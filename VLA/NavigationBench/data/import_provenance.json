@@ -1,0 +1,6 @@
+{
+  "source_url": "https://docs.google.com/spreadsheets/d/1Oi4QH0fcv85SBUtbgaYp_ro_VlNWH3JvPMVmWU2gGRo/edit",
+  "source_sha256": "302747d16ebbe7170f61470230f3207e20db83486aa4e519250abf06d166a33a",
+  "imported_labels": 41,
+  "caveat": "Existing conditional references, not independent ground truth. No new model runs."
+}

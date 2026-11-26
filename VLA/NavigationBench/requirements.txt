@@ -1,0 +1,4 @@
+opencv-python>=4.8,<5
+openai>=2
+anthropic>=0.40
+requests>=2.31,<3
