@@ -1,0 +1,9 @@
+{
+  "decisions": {"kind": "decisions", "model": "gpt-6-luna", "key_env": "OPENAI_API_KEY", "base_url_env": "OPENAI_BASE_URL"},
+  "openai": {"kind": "openai", "model": "SET_PROVIDED_OPENAI_MODEL", "key_env": "OPENAI_API_KEY", "base_url_env": "OPENAI_BASE_URL"},
+  "claude": {"kind": "anthropic", "model": "SET_PROVIDED_CLAUDE_MODEL", "key_env": "ANTHROPIC_API_KEY", "base_url_env": "ANTHROPIC_BASE_URL"},
+  "smolvlm": {"kind": "chat", "model": "SET_PROVIDED_SMOLVLM_DEPLOYMENT", "key_env": "SMOLVLM_API_KEY", "base_url_env": "SMOLVLM_BASE_URL"},
+  "qwen": {"kind": "chat", "model": "SET_PROVIDED_QWEN_DEPLOYMENT", "key_env": "QWEN_API_KEY", "base_url_env": "QWEN_BASE_URL"},
+  "openrouter": {"kind": "chat", "model": "SET_EXACT_FREE_VISION_MODEL_ID", "key_env": "OPENROUTER_API_KEY", "base_url": "https://openrouter.ai/api/v1"},
+  "uninavid": {"kind": "uninavid", "model": "SET_PROVIDED_UNINAVID_CHECKPOINT", "key_env": "UNINAVID_API_KEY", "endpoint_env": "UNINAVID_ENDPOINT"}
+}

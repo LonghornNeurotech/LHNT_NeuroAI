@@ -1,0 +1,23 @@
+Validation: 2026-11-26
+
+test_anthropic_sdk_contract (test_bench.BenchTests) ... ok
+test_complete_runner_records_invalid_raw_and_keeps_credentials_private (test_bench.BenchTests) ... ok
+test_conditionally_acceptable_and_stop_violation_are_separate (test_bench.BenchTests) ... ok
+test_context_excludes_future_and_other_scenarios (test_bench.BenchTests) ... ok
+test_historical_expected_counts (test_bench.BenchTests) ... ok
+test_missing_error_and_invalid_remain_in_denominator (test_bench.BenchTests) ... ok
+test_native_stop_is_not_fine_grained_stop_reason (test_bench.BenchTests) ... ok
+test_native_wrapper_reset_and_action_extraction (test_bench.BenchTests) ... ok
+test_openai_chat_and_decisions_sdk_contracts (test_bench.BenchTests) ... ok
+test_packet_has_no_reference_text_or_labels (test_bench.BenchTests) ... ok
+test_reject_duplicate_and_unknown_trace_ids (test_bench.BenchTests) ... ok
+test_strict_output_and_retained_raw_invalid_output (test_bench.BenchTests) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.092s
+
+OK
+
+bench.py and uninavid_server.py syntax compilation passed.
+All three videos decoded; 41 indexed frames extracted.
+Hosted provider calls and real Uni-NaVid checkpoint inference: NOT RUN.

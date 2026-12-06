@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+<rect width="1000" height="390" rx="18" fill="#101e2a"/>
+<g font-family="Arial,sans-serif" fill="#e7f1f7">
+<text x="36" y="43" font-size="25" font-weight="bold">Historical trace · preferred action agreement</text>
+<text x="36" y="73" font-size="15" fill="#a8bdcb">Existing unidentified assistant trace. New hosted-model comparison has not run.</text>
+<text x="36" y="131" font-size="18">Crossing</text>
+<rect x="225" y="112" width="565" height="28" rx="5" fill="#263e50"/>
+<rect x="225" y="112" width="470.83" height="28" rx="5" fill="#43c4b4"/>
+<text x="815" y="132" font-size="19">83.3% · 10/12</text>
+<text x="36" y="185" font-size="18">Corridor</text>
+<rect x="225" y="166" width="565" height="28" rx="5" fill="#263e50"/>
+<rect x="225" y="166" width="489.67" height="28" rx="5" fill="#43c4b4"/>
+<text x="815" y="186" font-size="19">86.7% · 13/15</text>
+<text x="36" y="239" font-size="18">Closed doors</text>
+<rect x="225" y="220" width="565" height="28" rx="5" fill="#263e50"/>
+<rect x="225" y="220" width="403.57" height="28" rx="5" fill="#43c4b4"/>
+<text x="815" y="240" font-size="19">71.4% · 10/14</text>
+<text x="36" y="293" font-size="18">All scenarios</text>
+<rect x="225" y="274" width="565" height="28" rx="5" fill="#263e50"/>
+<rect x="225" y="274" width="454.76" height="28" rx="5" fill="#43c4b4"/>
+<text x="815" y="294" font-size="19">80.5% · 33/41</text>
+<text x="36" y="366" font-size="14" fill="#a8bdcb">Conditional, post-hoc references. Agreement does not establish safe execution or navigation success.</text></g></svg>

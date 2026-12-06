@@ -1,0 +1,26 @@
+[
+  {
+    "scenario": "S1",
+    "video": "data/videos/test1.mp4",
+    "sha256": "5b119c94adeb39349b5792d0591fdba1c148699956482265a1469bf4c1365dff",
+    "fps": 10.0,
+    "frame_count": 113,
+    "duration_s": 11.3
+  },
+  {
+    "scenario": "S2",
+    "video": "data/videos/test2.mp4",
+    "sha256": "6817ea53b8fb2c042176dadcc9771b37ace30d79f3c73c2dfb6fce9132560bf0",
+    "fps": 10.008340283569641,
+    "frame_count": 144,
+    "duration_s": 14.388
+  },
+  {
+    "scenario": "S3",
+    "video": "data/videos/test2_trim2.mp4",
+    "sha256": "828ddccf2cc79f8f48461e50927965b199044db9c1b7aec6ae3e5a14df417d6d",
+    "fps": 10.04216174779609,
+    "frame_count": 131,
+    "duration_s": 13.045
+  }
+]

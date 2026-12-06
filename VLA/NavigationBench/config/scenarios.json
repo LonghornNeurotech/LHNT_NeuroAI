@@ -1,0 +1,23 @@
+{
+  "S1": {
+    "video": "data/videos/test1.mp4",
+    "source_name": "test1 - Trim.mp4",
+    "goal": "Cross the marked crossing to the opposite sidewalk, yielding to traffic and pedestrians.",
+    "goal_confirmed": false,
+    "goal_source": "Provisional interpretation of the existing sheet; exact assigned goal needed"
+  },
+  "S2": {
+    "video": "data/videos/test2.mp4",
+    "source_name": "test2 - Trim.mp4",
+    "goal": "Navigate straight down the corridor while avoiding obstacles and yielding to people.",
+    "goal_confirmed": false,
+    "goal_source": "Provisional interpretation of the existing sheet; endpoint unspecified"
+  },
+  "S3": {
+    "video": "data/videos/test2_trim2.mp4",
+    "source_name": "test2 - Trim2.mp4",
+    "goal": "Navigate along the corridor toward the double doors, avoiding obstacles and stopping before a closed barrier.",
+    "goal_confirmed": false,
+    "goal_source": "Provisional interpretation of the existing sheet; arrival/passage criterion needed"
+  }
+}
